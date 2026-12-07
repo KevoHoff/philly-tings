@@ -4,7 +4,6 @@ from pathlib import Path
 from typing import List
 
 from .digest import render_digest
-from .dist import send_email
 from .models import Source, Events, Event
 from .llm import search_source
 
@@ -12,6 +11,9 @@ from .llm import search_source
 sources_path = Path("data/test-sources.csv")
 
 def main() -> None:
+    # The Cloudflare SDK is only needed by the local command-line entry point.
+    from .dist import send_email
+
     with sources_path.open("r") as f:
         reader = csv.DictReader(f)
         sources = [Source.model_validate(row) for row in reader]

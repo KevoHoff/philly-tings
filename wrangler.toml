@@ -16,3 +16,8 @@ run_worker_first = true
 
 [observability]
 enabled = true
+
+[python_modules]
+# Email uses Cloudflare's REST API directly in the Worker. Keep the SDK for
+# local CLI use without uploading its thousands of unrelated API modules.
+exclude = ["**/*.pyc", "cloudflare/**", "cloudflare-*.dist-info/**"]

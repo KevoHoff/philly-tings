@@ -1,4 +1,5 @@
 import csv
+import json
 from io import StringIO
 
 from js import Date, Intl, Object
@@ -26,7 +27,6 @@ class Default(WorkerEntrypoint):
         # These SDKs need randomness at import time, which Workers only allows
         # after startup, when the scheduled event is being processed.
         import httpx
-        from cloudflare import AsyncCloudflare
         from openai import AsyncOpenAI
         from pyodide.http import pyfetch
         from event_tracker.digest import render_digest
@@ -62,15 +62,23 @@ class Default(WorkerEntrypoint):
             for source in sources:
                 events.events.extend((await search_source_async(source, client)).events)
 
-            cloudflare = AsyncCloudflare(api_token=env.CLOUDFLARE_API_TOKEN, http_client=http_client)
-            delivery = await cloudflare.email_sending.send(
-                account_id="31a2e573dbbb1bc0dff5e6e2b371b2d0",
-                from_="newsletter@kevinhoffman.dev",
-                to=[
+            payload = {
+                "from": "newsletter@kevinhoffman.dev",
+                "to": [
                     {"address": "kevohoffman@gmail.com", "name": "Bevin"},
                     {"address": "drishtikh@outlook.com", "name": "Beeboo"},
                 ],
-                subject="Philly Tings",
-                html=render_digest(events),
+                "subject": "Philly Tings",
+                "html": render_digest(events),
+            }
+            delivery = await pyfetch(
+                "https://api.cloudflare.com/client/v4/accounts/31a2e573dbbb1bc0dff5e6e2b371b2d0/email/sending/send",
+                method="POST",
+                headers={"Authorization": f"Bearer {env.CLOUDFLARE_API_TOKEN}", "Content-Type": "application/json"},
+                body=json.dumps(payload),
             )
-            print(f"Digest sent; delivered: {delivery.delivered}")
+            delivery.raise_for_status()
+            result = await delivery.json()
+            if not result.get("success"):
+                raise RuntimeError(f"Cloudflare email sending failed: {result.get('errors')}")
+            print(f"Digest sent; delivered: {result['result']['delivered']}")
