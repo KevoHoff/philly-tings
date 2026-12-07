@@ -1,6 +1,6 @@
 from datetime import date
 
-from event_tracker.models import Event, Source
+from event_tracker.models import Address, Event, Source
 
 
 def test_source():
@@ -17,7 +17,9 @@ def test_event():
         title="Title",
         desc="Description",
         date=date(2026, 11, 24),
-        url="https://www.example.com/"
+        url="https://www.example.com/",
+        address=Address(name=None, street=None, city=None, state=None, zip=None),
+        tags=[],
     )
     
     assert e.title == "Title"

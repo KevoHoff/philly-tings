@@ -19,15 +19,7 @@ def main() -> None:
     events = Events()
         
     for source in sources:
-        events.events.extend(search_source(source, filter="d").events)
-        
-    # with Path("data/results.json").open("r") as f:
-    #     events_json = json.load(f)
-        
-    #     events = Events()
-        
-    #     for event_json in events_json["events"]:
-    #         events.events.append(Event(**event_json))
+        events.events.extend(search_source(source, filter="w").events)
         
     digest = render_digest(events)
     send_email(digest)

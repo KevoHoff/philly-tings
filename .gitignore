@@ -8,5 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+.venv-workers/
 
 .env
+.dev.vars*
+.wrangler/
+src/vendor/
+python_modules/
