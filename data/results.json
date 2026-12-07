@@ -1,0 +1,532 @@
+{
+    "events": [
+        {
+            "title": "Philadelphia 76ers vs. Memphis Grizzlies",
+            "desc": "The 76ers host Memphis in a regular-season game at Xfinity Mobile Arena.",
+            "address": {
+                "name": "Xfinity Mobile Arena",
+                "street": "3601 S. Broad Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-01",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "sports"
+            ]
+        },
+        {
+            "title": "Philadelphia 76ers vs. Denver Nuggets",
+            "desc": "The 76ers host Denver in the second of two consecutive home games. The game is also Jewish Community Night, with Hanukkah-themed activities and food offerings.",
+            "address": {
+                "name": "Xfinity Mobile Arena",
+                "street": "3601 S. Broad Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-02",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "sports"
+            ]
+        },
+        {
+            "title": "Shine A Light",
+            "desc": "Celebrate Hanukkah with a live performance, food and family activities at the Weitzman National Museum of American Jewish History. The event is free with advance registration.",
+            "address": {
+                "name": "Weitzman National Museum of American Jewish History",
+                "street": "101 S. Independence Mall East",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-03",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "arts_crafts",
+                "seasonal",
+                "food"
+            ]
+        },
+        {
+            "title": "Philadelphia Flyers vs. New York Islanders — Rocky Night",
+            "desc": "The Flyers face the Islanders on Rocky Night, celebrating the film’s 50th anniversary with a special ticket package available.",
+            "address": {
+                "name": "Xfinity Mobile Arena",
+                "street": "3601 S. Broad Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-03",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "sports"
+            ]
+        },
+        {
+            "title": "Holiday Lights at Boathouse Row",
+            "desc": "See Boathouse Row illuminated for the holiday season, with different light colors marking Hanukkah, Christmas and Kwanzaa.",
+            "address": {
+                "name": "Boathouse Row",
+                "street": "1 Boathouse Row",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-03",
+            "url": "https://www.visitphilly.com/articles/philadelphia/must-see-holiday-attractions-in-philadelphia/",
+            "tags": [
+                "seasonal"
+            ]
+        },
+        {
+            "title": "Philly Holiday Tree Lighting",
+            "desc": "Join the free lighting celebration for Philadelphia’s holiday tree at City Hall, with seasonal festivities. The tree remains on display through January 2, 2027.",
+            "address": {
+                "name": "North apron of City Hall",
+                "street": "1400 John F. Kennedy Boulevard",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-03",
+            "url": "https://www.visitphilly.com/articles/philadelphia/must-see-holiday-attractions-in-philadelphia/",
+            "tags": [
+                "seasonal"
+            ]
+        },
+        {
+            "title": "Holidays in the Park at Historic Houses",
+            "desc": "Explore five Fairmount Park historic mansions decorated for the holidays. The houses offer different experiences on select dates, including tea, cider and cookies.",
+            "address": {
+                "name": "Laurel Hill Mansion",
+                "street": "3487 Edgley Drive",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-03",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "seasonal"
+            ]
+        },
+        {
+            "title": "Rose Tree Festival of Lights",
+            "desc": "Visit the holiday light display at Rose Tree County Park. The season opens with a tree-lighting ceremony, live music and Santa; special food and vendor nights are also scheduled.",
+            "address": {
+                "name": "Rose Tree Park",
+                "street": "1671 N. Providence Road",
+                "city": "Media",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-03",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "seasonal",
+                "food",
+                "shopping"
+            ]
+        },
+        {
+            "title": "Philadelphia Orchestra Holiday Concert",
+            "desc": "A seasonal concert by the Philadelphia Orchestra at the Kimmel Center for the Performing Arts.",
+            "address": {
+                "name": "Kimmel Center for the Performing Arts",
+                "street": "300 S. Broad Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-03",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "live_music",
+                "seasonal"
+            ]
+        },
+        {
+            "title": "Nut Cracker: A Holiday Circus & Cabaret Experience",
+            "desc": "Fabrika reimagines The Nutcracker as an adults-only holiday show featuring circus acts, comedy and drag performances. Runs on select dates through December 18.",
+            "address": {
+                "name": "Fabrika",
+                "street": "1108 Frankford Avenue",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-04",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "nightlife",
+                "arts_crafts",
+                "seasonal"
+            ]
+        },
+        {
+            "title": "Get Lit Weekends in Manayunk",
+            "desc": "Enjoy holiday lights along Manayunk’s Main Street, with select-weekend activities including a free trolley, Santa visits and an elf scavenger hunt.",
+            "address": {
+                "name": "Main Street, Manayunk",
+                "street": "Main Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-04",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "seasonal",
+                "shopping"
+            ]
+        },
+        {
+            "title": "George Balanchine’s The Nutcracker",
+            "desc": "See the Philadelphia Ballet’s holiday production of The Nutcracker at the Academy of Music. Performances run on select dates through December 31.",
+            "address": {
+                "name": "Academy of Music",
+                "street": "240 S. Broad Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-04",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "arts_crafts",
+                "seasonal"
+            ]
+        },
+        {
+            "title": "Historic Holiday Open House at the Betsy Ross House",
+            "desc": "Explore the historic house with winter-themed tours, Colonial chocolate-making demonstrations and holiday photo opportunities in the courtyard.",
+            "address": {
+                "name": "Betsy Ross House",
+                "street": "239 Arch Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-05",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "seasonal",
+                "arts_crafts"
+            ]
+        },
+        {
+            "title": "Cheese Fest at Bok",
+            "desc": "Meet local and regional cheesemakers at this all-ages festival, with cheese samples, cheese-inspired gifts, beer and wine. Day-of tickets are listed as available.",
+            "address": {
+                "name": "Bok",
+                "street": "1901 S. 9th Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-05",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "food",
+                "drinks",
+                "shopping"
+            ]
+        },
+        {
+            "title": "Deck the Alley 2026",
+            "desc": "Visit Elfreth’s Alley for a ticketed holiday open house with carolers, refreshments, decorations, children’s activities and Santa visits.",
+            "address": {
+                "name": "Elfreth’s Alley",
+                "street": "126 Elfreth’s Alley",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-05",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "seasonal",
+                "arts_crafts"
+            ]
+        },
+        {
+            "title": "Charles Dickens’ A Christmas Carol",
+            "desc": "Walnut Street Theatre for Kids presents a child-friendly musical adaptation of Dickens’ holiday classic on select dates through December 20.",
+            "address": {
+                "name": "Walnut Street Theatre",
+                "street": "825 Walnut Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-05",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "arts_crafts",
+                "seasonal"
+            ]
+        },
+        {
+            "title": "Alter Ego: Family Festival",
+            "desc": "Explore creativity through hands-on workshops, pop-up studios, board games and a costume-themed finale at this family festival at the Philadelphia Museum of Art.",
+            "address": {
+                "name": "Philadelphia Museum of Art",
+                "street": "2600 Benjamin Franklin Parkway",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-06",
+            "url": "https://www.visitphilly.com/uwishunu/things-to-do-in-philadelphia-this-week-weekend/",
+            "tags": [
+                "arts_crafts"
+            ]
+        },
+        {
+            "title": "Winter at Dilworth Park: Wintergarden",
+            "desc": "Stroll through the illuminated Wintergarden on Dilworth Park’s Greenfield Lawn, decorated with festive greenery and seasonal sculptures. The Wintergarden is scheduled to run through March 28, 2027.",
+            "address": {
+                "name": "Dilworth Park",
+                "street": "1 S. 15th Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-11-30",
+            "url": "https://www.visitphilly.com/articles/philadelphia/top-holiday-lights-attractions-in-philadelphia/",
+            "tags": [
+                "seasonal"
+            ]
+        },
+        {
+            "title": "A Very Furry Christmas at Sesame Place",
+            "desc": "Celebrate the season at Sesame Place with holiday lights, rides, a Christmas parade, seasonal entertainment and visits with Santa on select dates.",
+            "address": {
+                "name": "Sesame Place",
+                "street": "100 Sesame Road",
+                "city": "Langhorne",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-11-30",
+            "url": "https://www.visitphilly.com/articles/philadelphia/must-see-holiday-attractions-in-philadelphia/",
+            "tags": [
+                "seasonal"
+            ]
+        },
+        {
+            "title": "LumiNature at the Philadelphia Zoo",
+            "desc": "Explore the zoo’s immersive holiday light display, with seasonal entertainment, food and drink, and a Ferris wheel. Runs on select dates into January.",
+            "address": {
+                "name": "Philadelphia Zoo",
+                "street": "3400 W. Girard Avenue",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-11-30",
+            "url": "https://www.visitphilly.com/articles/philadelphia/must-see-holiday-attractions-in-philadelphia/",
+            "tags": [
+                "seasonal",
+                "food",
+                "drinks"
+            ]
+        },
+        {
+            "title": "Independence Blue Cross RiverRink Winterfest",
+            "desc": "Enjoy a winter waterfront festival with an ice rink, boardwalk games and rides, seasonal treats, firepits and warming cabins. The event is scheduled to run through February 28, 2027.",
+            "address": {
+                "name": "Independence Blue Cross RiverRink Winterfest",
+                "street": "101 S. Christopher Columbus Boulevard",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-11-30",
+            "url": "https://www.visitphilly.com/articles/philadelphia/must-see-holiday-attractions-in-philadelphia/",
+            "tags": [
+                "seasonal",
+                "exercise",
+                "food",
+                "drinks"
+            ]
+        },
+        {
+            "title": "Miracle on South 13th Street Holiday Light Display",
+            "desc": "Walk through a South Philadelphia neighborhood display where residents decorate their homes with elaborate holiday lights and themed displays. Open nightly through January 1.",
+            "address": {
+                "name": "Miracle on 13th Street",
+                "street": "1700 S. 13th Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-11-30",
+            "url": "https://www.visitphilly.com/articles/philadelphia/must-see-holiday-attractions-in-philadelphia/",
+            "tags": [
+                "seasonal"
+            ]
+        },
+        {
+            "title": "The Electrical Spectacle Light Show at Franklin Square",
+            "desc": "See Franklin Square’s free nightly holiday light show, with seasonal music and hundreds of thousands of lights. The show is scheduled through January 3, 2027.",
+            "address": {
+                "name": "Historic Franklin Square",
+                "street": "200 N. 6th Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-11-30",
+            "url": "https://www.visitphilly.com/articles/philadelphia/top-holiday-lights-attractions-in-philadelphia/",
+            "tags": [
+                "seasonal"
+            ]
+        },
+        {
+            "title": "Christmas Village in Philadelphia",
+            "desc": "Browse more than 100 vendors at the Bavarian-style holiday marketplace at LOVE Park and City Hall, with seasonal food, shopping and attractions. Runs through December 27.",
+            "address": {
+                "name": "LOVE Park and City Hall",
+                "street": "1500 Arch Street",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-11-30",
+            "url": "https://www.visitphilly.com/articles/philadelphia/top-holiday-lights-attractions-in-philadelphia/",
+            "tags": [
+                "seasonal",
+                "shopping",
+                "food"
+            ]
+        },
+        {
+            "title": "PAX Unplugged 2026",
+            "desc": "A convention celebrating tabletop gaming and game culture, with free play, tournaments, an expo hall, concerts, and panels.",
+            "address": {
+                "name": "Pennsylvania Convention Center",
+                "street": "1101 Arch St",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": 19107
+            },
+            "date": "2026-12-04",
+            "url": "https://do215.com/events/2026/12/4/pax-unplugged-2026-tickets",
+            "tags": [
+                "arts_crafts",
+                "networking"
+            ]
+        },
+        {
+            "title": "Firstival Philadelphia: Free Weather Science at The Franklin Institute",
+            "desc": "A free, hands-on celebration of Philadelphia’s weather-science history, featuring experts, demonstrations, and interactive activities. Museum admission is separate for the Franklin Institute’s other exhibits.",
+            "address": {
+                "name": "Franklin Institute",
+                "street": "222 N 20th St",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": 19103
+            },
+            "date": "2026-12-05",
+            "url": "https://do215.com/events/2026/12/5/firstival-philadelphia-free-weather-science-at-the-franklin-institute-tickets",
+            "tags": [
+                "arts_crafts"
+            ]
+        },
+        {
+            "title": "Christkindlmarkt 2026",
+            "desc": "The German Society of Pennsylvania’s holiday market features seasonal shopping, food, Kaffee and Kuchen, children’s crafts, carols, and a visit from Santa.",
+            "address": {
+                "name": "The German Society of Pennsylvania",
+                "street": "611 Spring Garden St",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": 19123
+            },
+            "date": "2026-12-05",
+            "url": "https://do215.com/events/2026/12/5/free-christkindlmarkt-2026-tickets",
+            "tags": [
+                "seasonal",
+                "shopping",
+                "food"
+            ]
+        },
+        {
+            "title": "Winter Holiday Market",
+            "desc": "Shop for distinctive holiday gifts, enjoy festive treats, and take in the seasonal atmosphere at this market hosted by The Latvian Society.",
+            "address": {
+                "name": "The Latvian Society",
+                "street": null,
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": null
+            },
+            "date": "2026-12-05",
+            "url": "https://do215.com/events/2026/12/5/winter-holiday-market-tickets",
+            "tags": [
+                "seasonal",
+                "shopping",
+                "food"
+            ]
+        },
+        {
+            "title": "Oaks Christmas Market",
+            "desc": "A free-admission holiday market with more than 100 crafters and vendors, plus family activities such as Christmas coloring and a Santa photo station.",
+            "address": {
+                "name": "Greater Philadelphia Expo Center at Oaks",
+                "street": "100 Station Ave",
+                "city": "Oaks",
+                "state": "PA",
+                "zip": 19456
+            },
+            "date": "2026-12-05",
+            "url": "https://do215.com/events/2026/12/5/oaks-christmas-market-tickets",
+            "tags": [
+                "seasonal",
+                "shopping"
+            ]
+        },
+        {
+            "title": "Ardmore Holiday Market",
+            "desc": "Browse a craft market curated by Art Star, featuring more than 20 vendors and live music on Cricket Avenue. A rain date is listed for December 6.",
+            "address": {
+                "name": "Cricket Avenue",
+                "street": "Cricket Ave",
+                "city": "Ardmore",
+                "state": "PA",
+                "zip": 19003
+            },
+            "date": "2026-12-05",
+            "url": "https://do215.com/events/2026/12/5/ardmore-holiday-market-tickets",
+            "tags": [
+                "seasonal",
+                "shopping",
+                "live_music"
+            ]
+        },
+        {
+            "title": "Shadowscene Holiday Bazaar - a rock n' roll market",
+            "desc": "A holiday market with vendors, live bands, DJs, theatrical hosts, pop-up photo booths, live art, and themed drinks. RSVP is available for free entry.",
+            "address": {
+                "name": "Star|Bolt",
+                "street": "1936 N Front St",
+                "city": "Philadelphia",
+                "state": "PA",
+                "zip": 19122
+            },
+            "date": "2026-12-12",
+            "url": "https://do215.com/shadowscene-holiday-bazaar",
+            "tags": [
+                "seasonal",
+                "shopping",
+                "live_music",
+                "drinks"
+            ]
+        }
+    ]
+}
